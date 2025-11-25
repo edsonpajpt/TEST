@@ -1,11 +1,3 @@
-# Projeto Spring Boot - Demo API
-
-Projeto minimal de exemplo com Spring Boot e um endpoint REST.
-
-Como compilar:
-
-```bash
-mvn package
 # Projeto Spring Boot - Demo API (Gradle)
 
 Projeto minimal de exemplo com Spring Boot e um endpoint REST.
