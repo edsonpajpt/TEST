@@ -6,14 +6,10 @@ Como compilar e executar (com Gradle):
 
 ```bash
 # Build
-./gradlew clean build    # se houver wrapper
-# ou
-gradle clean build
+./gradlew clean build
 
 # Executar
 ./gradlew bootRun
-# ou
-gradle bootRun
 ```
 
 Gerar JAR e executar:
